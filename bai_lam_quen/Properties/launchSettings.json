@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "bai_lam_quen": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
